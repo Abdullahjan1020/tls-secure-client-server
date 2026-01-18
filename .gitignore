@@ -1,0 +1,9 @@
+# Ignore private keys
+*.key
+
+# Ignore TLS session key logs
+*.log
+ssl_keys.log
+
+# Ignore Python cache
+__pycache__/
